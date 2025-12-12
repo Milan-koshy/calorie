@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calorie Finder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 class="animated-title">
+      Calorie <span>Finder</span>
+      <div class="particles"></div>
+    </h1>
+
+    <div class="search-section">
+      <label for="food-input">Enter food name (e.g. potato, rice, spinach):</label>
+      <input type="text" id="food-input" placeholder="Food name..." />
+      <button id="lookup-btn">Lookup Calories</button>
+    </div>
+
+    <div class="result-section" id="result-section">
+      <!-- result / message appears here -->
+    </div>
+
+    <div class="note">
+      <small>Calories are approximate per 100 g edible portion.</small>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
